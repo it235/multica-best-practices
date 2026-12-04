@@ -33,11 +33,7 @@ if sys.platform == "win32" and hasattr(sys.stdout, "buffer"):
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 SKILL_DIR = SCRIPTS_DIR.parent
-_LIB = SKILL_DIR.parent.parent / "_lib"
-if str(_LIB) not in sys.path:
-    sys.path.insert(0, str(_LIB))
-
-from 按 skill 名 import resolve_skill_dir  # noqa: E402
+from resolve_skills import resolve_skill_dir  # noqa: E402
 
 try:
     import local_env  # noqa: F401  — 加载 config.local.env

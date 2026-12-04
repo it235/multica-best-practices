@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 本文件记录本项目的所有重要变更。新条目采用中英结合写法（Chinese-first, English alongside）。
 
+## v0.0.18 - 2026-12-04
+
+### Fixed / 修复
+
+- 修复中英文 T1 资料采集和 T3 API 校验，以及中文 CI/CD 的 Python 入口。平台 Skill 可通过显式根目录、同级挂载或仓库的分组目录按名称解析。英文 CI/CD 配套脚本仍待补齐。
+- Fixed the Python entrypoints for T1 data collection and T3 API validation in both languages and for Chinese CI/CD. Platform skills resolve by name from a configured root, sibling mounts, or the grouped repository layout. English CI/CD scripts are pending.
+
 ## v0.0.17 - 2026-09-10 · 命名对齐内网 + 删除 gate-setup + 公开 knowledge-base / Rename to internal names, drop gate-setup, publish knowledge-base
 
 ### Changed / 变更

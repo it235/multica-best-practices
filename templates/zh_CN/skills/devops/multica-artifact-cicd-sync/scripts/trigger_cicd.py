@@ -17,7 +17,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 SKILL_DIR = SCRIPT_DIR.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
-from 按 skill 名 import resolve_skill_dir  # noqa: E402
+from resolve_skills import resolve_skill_dir  # noqa: E402
 
 
 def run_python(script: Path, args: list[str]) -> tuple[int, str]:
