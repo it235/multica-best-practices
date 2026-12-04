@@ -2,17 +2,13 @@
 from __future__ import annotations
 
 import ast
-import sys
 from pathlib import Path
 
 import yaml
 
-SKILL_DIR = Path(__file__).resolve().parent.parent
-_LIB = SKILL_DIR.parent.parent / "_lib"
-if str(_LIB) not in sys.path:
-    sys.path.insert(0, str(_LIB))
+from resolve_skills import resolve_skill_dir
 
-from 按 skill 名 import resolve_skill_dir  # noqa: E402
+SKILL_DIR = Path(__file__).resolve().parent.parent
 
 for rel in ["SKILL.md", "config.yaml"]:
     assert (SKILL_DIR / rel).is_file(), rel
